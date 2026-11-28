@@ -36,6 +36,7 @@ On a FRESH INSTALL of Arch Linux, these packages are NECESSARY!
 33. nwg-look
 34. qt5ct
 35. qt6ct
+36. matugen
 
 
 
