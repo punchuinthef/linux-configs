@@ -37,7 +37,8 @@ On a FRESH INSTALL of Arch Linux, these packages are NECESSARY!
 34. qt5ct
 35. qt6ct
 36. matugen
-
+37. quickshell
+38. git
 
 
 
