@@ -18,6 +18,7 @@ cp -a fish/ "$HOME/.config/"
 cp -a cava/ "$HOME/.config"
 cp -a sptlrx/ "$HOME/.config"
 cp -a fastfetch/ "$HOME/.config"
+cp -a matugen/ "$HOME/.config"
 # Creating the Emoji-specific directory for qs
 mkdir -p $HOME/.local/share
 
