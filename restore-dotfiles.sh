@@ -15,7 +15,9 @@ cp -a hypr/ "$HOME/.config/"
 cp -a nvim/ "$HOME/.config/"
 cp -a quickshell/ "$HOME/.config/"
 cp -a fish/ "$HOME/.config/"
-
+cp -a cava/ "$HOME/.config"
+cp -a sptlrx/ "$HOME/.config"
+cp -a fastfetch/ "$HOME/.config"
 # Creating the Emoji-specific directory for qs
 mkdir -p $HOME/.local/share
 
