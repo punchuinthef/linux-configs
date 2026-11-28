@@ -1,0 +1,9 @@
+[config]
+reload_apps = false
+
+
+
+[templates.yalmp]
+input_path = '~/.config/matugen/templates/yalmp.json'
+output_path = '~/.config/yalmp/config/matugen.json'
+
