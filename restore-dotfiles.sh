@@ -8,7 +8,7 @@ git clone https://github.com/punchuinthef/linux-configs.git
 cd linux-configs
 
 # Creating the directory
-mkdir -p $HOME/.config
+mkdir -p "$HOME/.config"
 
 # Moving the dotfiles into their respective homes
 cp -a hypr/ "$HOME/.config/"
@@ -20,7 +20,7 @@ cp -a sptlrx/ "$HOME/.config"
 cp -a fastfetch/ "$HOME/.config"
 cp -a matugen/ "$HOME/.config"
 # Creating the Emoji-specific directory for qs
-mkdir -p $HOME/.local/share
+mkdir -p "$HOME/.local/share"
 
 # Move the emoji.json file there
 cd ~/.config/quickshell 
